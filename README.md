@@ -69,8 +69,8 @@ My research investigates how neural networks learn, transfer, and preserve usefu
 *British Machine Vision Conference (BMVC), 2026* · First author
 
 **[Domain Generalization-Based Disentanglement of Subject Bias from Stress Signals for Multimodal Stress Recognition](https://bmvc2026.bmva.org/proceedings/)**  
-Seungkeon Lee, **Yeongje Park**, Eui Chul Lee  
-*British Machine Vision Conference (BMVC), 2026* · Paper #749
+Seungkeon Lee†, **Yeongje Park†**, Eui Chul Lee  
+*British Machine Vision Conference (BMVC), 2026* · Co-first author · Paper #749
 
 **[rePPG: Relighting Photoplethysmography Signal to Video](https://doi.org/10.3390/biomimetics11040230)**  
 Seunghyun Kim, **Yeongje Park**, Byeongseon An, Eui Chul Lee  
